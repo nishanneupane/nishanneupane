@@ -25,7 +25,8 @@
     { "name": "ResolveAI", "repository": "", "description": "AI customer support grounded in business knowledge, with citations and human handoff.", "language": "", "tags": [] }
   ],
   "visual": {
-    "light": { "background": "#F2F7F2", "card": "#FBFDFB", "border": "#D7E5D9", "text": "#102116", "muted": "#607568", "grid": ["#E4F0E8", "#B8D8C2", "#75B88A", "#27834A", "#14532D"] },
-    "dark": { "background": "#080D0A", "card": "#0D1711", "border": "#1D3527", "text": "#E8F3EA", "muted": "#A1B8A8", "grid": ["#07110B", "#10251A", "#17452B", "#237A45", "#45C477"] }
+    "identity": "Kathmandu field notes / a personal product atlas",
+    "light": { "background": "#F1F0E5", "card": "#FAF9F1", "border": "#D4D9C7", "text": "#15251D", "muted": "#647568", "grid": ["#E5E8D9", "#C5D6B6", "#8FB47B", "#4B8753", "#20543B"] },
+    "dark": { "background": "#08110E", "card": "#0E1A16", "border": "#263B31", "text": "#EDF0DF", "muted": "#A4B6A7", "grid": ["#101B16", "#1A2C22", "#31533A", "#52834D", "#A8CF70"] }
   }
 }
