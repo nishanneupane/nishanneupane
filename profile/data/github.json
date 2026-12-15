@@ -1,0 +1,18 @@
+{
+  "mode": "sample",
+  "fetchedAt": null,
+  "year": 2026,
+  "contributions": [],
+  "totalContributions": null,
+  "currentStreak": null,
+  "longestStreak": null,
+  "longestStreakDates": null,
+  "commits": null,
+  "pullRequests": null,
+  "issues": null,
+  "stars": null,
+  "publicRepositories": null,
+  "followers": null,
+  "languages": [],
+  "notice": "Sample data is shown until a successful GitHub GraphQL fetch is available."
+}

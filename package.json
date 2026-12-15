@@ -1,0 +1,9 @@
+{
+  "name": "nishan-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "fetch": "node profile/fetch.mjs", "render": "node profile/render.mjs", "preview": "node preview/server.mjs" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2", "simple-icons": "15.15.0", "sharp": "0.34.3", "subset-font": "2.4.0" }
+}

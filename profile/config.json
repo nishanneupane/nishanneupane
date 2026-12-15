@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "username": "nishanneupane",
+    "name": "Nishan",
+    "role": "Full-stack developer building SaaS products and AI-powered solutions.",
+    "location": "Kathmandu, Nepal",
+    "portfolio": "https://nishanneupane.com.np",
+    "github": "https://github.com/nishanneupane",
+    "avatar": "profile/assets/avatar.jpg",
+    "email": "com.nishanneupane@gmail.com",
+    "social": { "instagram": "", "linkedin": "" }
+  },
+  "about": [
+    { "date": "now", "message": "Building SaaS products, AI apps, and useful dev tools." },
+    { "date": "recent", "message": "Exploring LLMs, agents, RAG, and scalable backends." },
+    { "date": "shipping", "message": "Shipping with Next.js, NestJS, PostgreSQL, and the modern web." },
+    { "date": "2024", "message": "Started my software development journey." }
+  ],
+  "technologies": ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "NestJS", "Express", "PostgreSQL", "Prisma", "Redis", "Docker", "AWS", "Tailwind CSS", "Python", "LangChain", "OpenAI"],
+  "projects": [
+    { "name": "Kinyo", "repository": "", "description": "Multi-tenant ecommerce and COD operations platform.", "language": "", "tags": [] },
+    { "name": "Vibely", "repository": "", "description": "Wellness and personal-care service discovery and booking.", "language": "", "tags": [] },
+    { "name": "Nimbo Pro", "repository": "https://github.com/nishanneupane/nimbopro", "description": "Standalone task planning, assignment, and productivity management.", "language": "", "tags": [] },
+    { "name": "MareApp", "repository": "https://github.com/nishanneupane/mare-ai-saas", "description": "Business software focused on practical operational problems.", "language": "", "tags": [] },
+    { "name": "ResolveAI", "repository": "", "description": "AI customer support grounded in business knowledge, with citations and human handoff.", "language": "", "tags": [] }
+  ],
+  "visual": {
+    "light": { "background": "#F2F7F2", "card": "#FBFDFB", "border": "#D7E5D9", "text": "#102116", "muted": "#607568", "grid": ["#E4F0E8", "#B8D8C2", "#75B88A", "#27834A", "#14532D"] },
+    "dark": { "background": "#080D0A", "card": "#0D1711", "border": "#1D3527", "text": "#E8F3EA", "muted": "#A1B8A8", "grid": ["#07110B", "#10251A", "#17452B", "#237A45", "#45C477"] }
+  }
+}
