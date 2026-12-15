@@ -96,12 +96,12 @@ for (const mode of ['light','dark']) {
  }
  let heading=`${vars(t)}${text(24,43,'$ ls ./projects',18,'muted',600)}${text(1250,43,'5 repos · product work',12,'muted',400,'text-anchor="end"')}`;
  await svg('projects-heading',mode,1280,72,heading,charsBase);
- for(const [i,s] of [['github','GitHub',p.github],['portfolio','Portfolio',p.portfolio],['instagram','Instagram',p.social.instagram],['linkedin','LinkedIn',p.social.linkedin],['email','Email',p.email?`mailto:${p.email}`:'']]){
-  const link=s==='email'?p.email:s[2];const isKnown=Boolean(link);const label=s[1];const ico=iconSvg(label);
+ for(const [index,key,label,link] of [['1','github','GitHub',p.github],['2','portfolio','Portfolio',p.portfolio],['3','instagram','Instagram',p.social.instagram],['4','linkedin','LinkedIn',p.social.linkedin],['5','email','Email',p.email?`mailto:${p.email}`:'']]){
+  const isKnown=Boolean(link);const ico=iconSvg(label);
   let soc=`${vars(t)}<rect x="17" y="19" width="28" height="28" rx="7" fill="${sq[1]}"/>`;
   if(ico){const m=ico.match(/d="([^"]+)"/);if(m)soc+=`<path transform="translate(22 24) scale(.75)" d="${m[1]}" fill="${sq[4]}"/>`;}
   soc+=text(58,38,label,14,'text',600)+text(58,58,isKnown?'configured':'add in config.json',10,'muted');
-  await svg(`social-${i+1}`,mode,250,78,soc,charsBase+label+'configuredaddinconfig.json');
+  await svg(`social-${index}`,mode,250,78,soc,charsBase+label+'configuredaddinconfig.json');
  }
  let foot=`${vars(t)}${text(32,44,'$ git push origin main',17,'muted',600)}${text(1248,44,'Everything up-to-date',15,'text',500,'text-anchor="end"')}`;
  for(let i=0;i<36;i++)foot+=`<rect class="pixel" style="animation-delay:${i*.08}s" x="32" y="62" width="${10+i*25}" height="4" rx="2" fill="${sq[4]}"/>`;
